@@ -11,11 +11,11 @@ export default defineNuxtConfig({
   runtimeConfig: {
     bsApiKey: process.env.NUXT_BS_API_KEY || "",
     feedback: {
-      repo: "Feedback_verzeichnis-der-verfahren-mit-personendaten",
+      repo: "Feedback_Datenkatalog-Tools",
       repoOwner: "DCC-BS",
-      project: "verzeichnis-der-verfahren-mit-personendaten",
+      project: "VVP",
       githubToken: process.env.FEEDBACK_GITHUB_TOKEN || "",
-      label: "feedback",
+      label: "VVP",
     },
   },
 
